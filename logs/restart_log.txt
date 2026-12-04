@@ -1,0 +1,24 @@
+RESTART DEMO - save, restart, retrieve
+================================================================
+Starting data file = data/sample_sales_data.json (2 records: C1001, C3001)
+
+STEP 1 - Enter a record and save it
+  [process 212] Application started
+  Entered: customer C4001 - Family SUV 85,000.00 + Floor mats 450.00
+  Saved the sale for customer C4001. Application closed.
+
+STEP 2 - Restart the application and retrieve the saved record
+  [process 213] Application restarted (fresh process, empty memory)
+  Reading saved sales from: sales_data.json
+  Retrieved customer C4001 (FleetSale):
+    - Family SUV: AED 85,000.00
+    - Floor mats: AED 450.00
+
+### Invoice for customer C4001
+
+- Subtotal: AED 85,450.00
+- Discount: AED 0.00
+- VAT (5%): AED 4,272.50
+- **Total: AED 89,722.50**
+
+  Unknown ID handled with try/except: No saved sale found for customer C9999.
